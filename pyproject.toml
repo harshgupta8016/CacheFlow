@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cacheflow"
+version = "0.1.0"
+description = "Crawl a site/directory, hash its files, and track changes via manifests."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Cacheflow Contributors" }]
+dependencies = ["dnspython>=2.4.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov>=4.0"]
+
+[project.scripts]
+cacheflow = "cacheflow.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cacheflow*", "axiom*"]  
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

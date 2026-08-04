@@ -1,0 +1,10 @@
+body {
+  font-family: sans-serif;
+  margin: 2rem auto;
+  max-width: 640px;
+  background: #fafafa url("bg.png");
+}
+
+h1 {
+  color: #222;
+}
