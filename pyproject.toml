@@ -16,10 +16,9 @@ dependencies = ["dnspython>=2.4.0"]
 dev = ["pytest>=7.0", "pytest-cov>=4.0"]
 
 [project.scripts]
-cacheflow = "cacheflow.cli:main"
+cacheflow = "axiom.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["cacheflow*", "axiom*"]  
 
-[tool.pytest.ini_options]
-testpaths = ["tests"]
+
